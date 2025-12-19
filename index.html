@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Quản Lý Danh Sách Sinh Viên</h2>
+      <div class="input-group">
+        <input id="name" type="text" placeholder="Tên sinh viên" />
+        <input id="age" type="number" placeholder="Tuổi" /> </br>
+        <input id="className" type="text" placeholder="Lớp" />
+        <button onclick="handleCreateStudent()" id="btnAdd">Thêm sinh viên</button>
+      </div>
+      <!-- Phạm vi input search -->
+       <div class="search">
+        <input oninput="handleSearchStudent(event)" type="text" placeholder="Tìm kiếm sinh viên...">
+       </div>
+      <!--Phạm vi danh sách sinh viên -->
+      <table border="1" style="width: 50%">
+        <thead>
+          <tr>
+            <th>Tên</th>
+            <th>Tuổi</th>
+            <th>Lớp</th>
+            <th>Hành Động</th>
+          </tr>
+       
+        </thead>
+          <tbody id="studentList">
+          <!-- Dữ liệu được tạo từ JS -->
+        </tbody>
+      </table>
+    </div>
+    </div>
+    <!-- js -->
+    <script src="./script.js"></script>
+  </body>
+</html>
